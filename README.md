@@ -7,6 +7,7 @@ English academic homepage for `hi-minjae/hi-minjae.github.io`. The single-page l
 - Edit `index.md` for the introductory paragraphs.
 - Edit the files in `_includes/sections/` for publications, education, research experience, patents, funding, teaching, and other CV content. The homepage and the printable CV use these same Markdown files.
 - Edit `_config.yml` for contact information, profile links, and the FScale Artifact Repository URL shown with the FScale publication.
+- Replace `assets/Minjae-Kim-CV.pdf` to update the PDF linked at the top of the homepage.
 - Replace `assets/portrait.webp` to update the portrait. If its aspect ratio changes, update the dimensions in `_layouts/home.html`.
 
 ## Preview locally
@@ -18,7 +19,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Open <http://localhost:4000/>. The CV opens at `/cv.html` and offers **Print / Save as PDF**. To generate an offline preview, run `bundle exec jekyll build` and open `_site/index.html`.
+Open <http://localhost:4000/>. The web CV at `/cv.html` also offers **Print / Save as PDF**. To generate an offline preview, run `bundle exec jekyll build` and open `_site/index.html`.
 
 ## GitHub Pages
 
