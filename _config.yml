@@ -1,0 +1,16 @@
+title: Minjae Kim
+description: Ph.D. student at Yonsei University researching computer architecture, CXL memory fabrics, and rack-scale systems.
+url: https://hi-minjae.github.io
+email: minjae.kim@yonsei.ac.kr
+phone: "+82 10-9339-0154"
+phone_uri: "+821093390154"
+lab_url: http://escal.yonsei.ac.kr/
+github_url: https://github.com/hi-minjae
+fscale_artifact_url: https://github.com/netlab-wisconsin/FScale
+fscale_publication_url: https://gaudi.yonsei.ac.kr/blogs/#paper-coherent-cxl-memory-fabric-nsdi-2027
+markdown: kramdown
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

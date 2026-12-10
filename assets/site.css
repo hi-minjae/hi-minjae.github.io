@@ -1,0 +1,275 @@
+:root {
+  color-scheme: light;
+  --ink: #17222b;
+  --secondary: #50606a;
+  --link: #00586c;
+  --rule: #d3dfe3;
+  --paper: #fff;
+  font: 100%/1.6 system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.page {
+  max-width: 52rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 5vw, 3.25rem) clamp(1.1rem, 4vw, 2rem) 3.5rem;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.19em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 1;
+  inset: 0.75rem auto auto 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--paper);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(11rem, 26vw, 14.5rem);
+  gap: clamp(1.25rem, 4vw, 2.5rem);
+  align-items: start;
+  padding-bottom: 0.6rem;
+}
+
+h1 {
+  margin: 0;
+  font: 600 clamp(2.45rem, 6vw, 3.25rem)/1.05 Georgia, serif;
+  letter-spacing: -0.035em;
+}
+
+.affiliation {
+  margin: 0.45rem 0 0;
+  color: var(--secondary);
+  font-size: 1.03rem;
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.05rem;
+  row-gap: 0.2rem;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+.bio p {
+  margin: 0.95rem 0 0;
+}
+
+.portrait {
+  text-align: center;
+  font-size: 0.79rem;
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+  margin: 0 auto 0.55rem;
+}
+
+.portrait a {
+  overflow-wrap: anywhere;
+}
+
+.section {
+  margin-top: 2.5rem;
+}
+
+.section h2 {
+  margin: 0 0 1rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--rule);
+  font: 600 1.8rem/1.2 Georgia, serif;
+  letter-spacing: -0.018em;
+}
+
+.section h3,
+.section h4 {
+  margin: 1rem 0 0.18rem;
+  line-height: 1.4;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.section:first-of-type h3 {
+  margin-top: 1.65rem;
+  color: var(--secondary);
+  font-size: 0.9rem;
+  letter-spacing: 0.015em;
+}
+
+.section h2 + h3,
+.section:first-of-type h2 + h3 {
+  margin-top: 0;
+}
+
+.section h3 + h4 {
+  margin-top: 0.55rem;
+}
+
+.section p,
+.section ul {
+  margin-block: 0.25rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+.section em {
+  color: var(--secondary);
+}
+
+.section ul {
+  padding-inline-start: 1.3rem;
+}
+
+.section li + li {
+  margin-top: 0.2rem;
+}
+
+.cv-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: start;
+  gap: 0.85rem 1.5rem;
+}
+
+.cv-header address,
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.95rem;
+  font-size: 0.92rem;
+  font-style: normal;
+}
+
+.cv-header address {
+  margin-top: 0.65rem;
+}
+
+.cv-actions button {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--link);
+  border-radius: 0.25rem;
+  color: var(--link);
+  background: var(--paper);
+  font: inherit;
+  cursor: pointer;
+}
+
+.cv-actions button:hover {
+  background: #edf5f7;
+}
+
+.print-only {
+  display: none;
+}
+
+@media (max-width: 36rem) {
+  .profile {
+    grid-template-columns: 1fr;
+  }
+
+  .portrait {
+    width: min(12rem, 100%);
+  }
+
+  .section {
+    margin-top: 1.85rem;
+  }
+}
+
+@media print {
+  @page {
+    margin: 0.55in;
+  }
+
+  .cv-page .page {
+    max-width: none;
+    padding: 0;
+    color: #000;
+    font-size: 10pt;
+    line-height: 1.35;
+  }
+
+  .cv-page a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .cv-page .section {
+    margin-top: 0.9rem;
+  }
+
+  .cv-page h1 {
+    font-size: 26pt;
+  }
+
+  .cv-page .section h2 {
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.2rem;
+    font-size: 15pt;
+  }
+
+  .cv-page .section h3,
+  .cv-page .section h4 {
+    margin-block: 0.55rem 0.1rem;
+    font-size: 10pt;
+  }
+
+  .cv-page .section p,
+  .cv-page .section ul {
+    margin-block: 0 0.5rem;
+    font-size: inherit;
+  }
+
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+  }
+
+  .cv-page .section p,
+  .cv-page .section li {
+    break-inside: avoid;
+  }
+
+  .cv-actions,
+  .skip-link {
+    display: none;
+  }
+
+  .print-only {
+    display: inline;
+  }
+}

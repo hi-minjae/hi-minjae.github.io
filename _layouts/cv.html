@@ -1,0 +1,28 @@
+---
+layout: base
+---
+<header class="cv-header">
+  <div>
+    <h1>{{ site.title | escape }}</h1>
+    <p class="affiliation">Curriculum Vitae</p>
+    <address>
+      <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>
+      <a href="tel:{{ site.phone_uri | escape }}">{{ site.phone | escape }}</a>
+      <a class="print-only" href="{{ site.url | escape }}">{{ site.url | remove: "https://" | escape }}</a>
+    </address>
+  </div>
+  <nav class="cv-actions" aria-label="CV links">
+    <a href="index.html">Home</a>
+    <button id="print-cv" type="button" hidden>Print / Save as PDF</button>
+  </nav>
+</header>
+
+{{ content }}
+
+{% include sections.html %}
+
+<script>
+  const printButton = document.getElementById('print-cv');
+  printButton.hidden = false;
+  printButton.addEventListener('click', () => window.print());
+</script>
