@@ -6,7 +6,7 @@ English academic homepage for `hi-minjae/hi-minjae.github.io`. The single-page l
 
 - Edit `index.md` for the introductory paragraphs.
 - Edit the files in `_includes/sections/` for publications, education, research experience, patents, funding, teaching, and other CV content. The homepage and the printable CV use these same Markdown files.
-- Edit `_config.yml` for contact information, profile links, and the FScale Artifact Repository URL. Once `fscale_artifact_url` is set, direct links appear in the homepage header and with the FScale publication.
+- Edit `_config.yml` for contact information, profile links, and the FScale Artifact Repository URL shown with the FScale publication.
 - Replace `assets/portrait.webp` to update the portrait. If its aspect ratio changes, update the dimensions in `_layouts/home.html`.
 
 ## Preview locally

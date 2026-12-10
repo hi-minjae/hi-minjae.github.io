@@ -71,13 +71,17 @@ h1 {
 .profile-links {
   display: flex;
   flex-wrap: wrap;
-  column-gap: 1.05rem;
+  column-gap: 0.4rem;
   row-gap: 0.2rem;
   margin: 0.85rem 0 0;
   padding: 0;
   list-style: none;
   font-size: 0.94rem;
   font-weight: 600;
+}
+
+.profile-link-separator {
+  color: var(--secondary);
 }
 
 .bio p {
@@ -206,6 +210,13 @@ h1 {
 
   .section {
     margin-top: 1.85rem;
+  }
+}
+
+@media (max-width: 24rem) {
+  .profile-links {
+    column-gap: 0.24rem;
+    font-size: 0.82rem;
   }
 }
 

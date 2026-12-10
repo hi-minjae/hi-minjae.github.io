@@ -8,13 +8,12 @@ layout: base
     <nav aria-label="Profile links">
       <ul class="profile-links">
         <li><a href="cv.html">CV</a></li>
+        <li aria-hidden="true" class="profile-link-separator">·</li>
+        <li><a href="{{ site.scholar_url | escape }}">Google Scholar</a></li>
+        <li aria-hidden="true" class="profile-link-separator">·</li>
         <li><a href="{{ site.github_url | escape }}">GitHub</a></li>
-        <li><a href="{{ site.lab_url | escape }}">Lab</a></li>
-        {% if site.fscale_artifact_url != empty %}
-          <li><a href="{{ site.fscale_artifact_url | escape }}">FScale Artifact Repository</a></li>
-        {% else %}
-          <li><a href="#fscale">FScale</a></li>
-        {% endif %}
+        <li aria-hidden="true" class="profile-link-separator">·</li>
+        <li><a href="{{ site.linkedin_url | escape }}">LinkedIn</a></li>
       </ul>
     </nav>
     <div class="bio">{{ content }}</div>
