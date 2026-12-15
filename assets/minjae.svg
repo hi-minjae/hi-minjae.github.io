@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Minjae Kim</title>
+  <defs>
+    <radialGradient id="face" cx=".5" cy=".35" r=".67">
+      <stop stop-color="#ffdfb8"/><stop offset=".75" stop-color="#ffc38d"/><stop offset="1" stop-color="#e79868"/>
+    </radialGradient>
+    <linearGradient id="hair" x2=".25" y2="1">
+      <stop stop-color="#3b3641"/><stop offset="1" stop-color="#191721"/>
+    </linearGradient>
+  </defs>
+  <path fill="#182d53" d="M8 64Q9 53 32 52Q55 53 56 64Z"/>
+  <path fill="#eb9e6b" d="M24 48V56L32 63L40 56V48"/>
+  <path fill="#375789" d="M9 64Q6 57 17 53L23 51L32 63L41 51L47 53Q58 57 55 64L42 59L36 64H28L22 59Z"/>
+  <g fill="#f2a575"><ellipse cx="9" cy="34" rx="6" ry="8"/><ellipse cx="55" cy="34" rx="6" ry="8"/></g>
+  <path fill="url(#face)" d="M9 26Q9 5 32 5T55 26L54 36C53 50 40 57 32 57S11 50 10 36Z"/>
+  <path fill="url(#hair)" d="M9 34C8 29 2 24 6 14C9 6 19 1 30 2C40-1 55 6 58 17Q60 26 54 34L51 23Q42 21 37 12Q37 20 42 23Q33 21 32 14Q26 24 14 25L11 34Z"/>
+  <path d="M16 29Q21 26 26 28M38 28Q43 26 48 29" fill="none" stroke="#462b26" stroke-width="2.3" stroke-linecap="round"/>
+  <g fill="#251921"><ellipse cx="22" cy="35" rx="2.8" ry="3.4"/><ellipse cx="42" cy="35" rx="2.8" ry="3.4"/></g>
+  <g fill="#fff"><circle cx="21" cy="34" r=".85"/><circle cx="41" cy="34" r=".85"/></g>
+  <path d="M30 40Q32 42 34 40" stroke="#d78556" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+  <path fill="#933e32" d="M22 44Q32 47 42 44Q39 52 32 52Q25 52 22 44"/>
+  <path fill="white" d="M24 45Q32 47 40 45Q38 48 32 48Q26 48 24 45"/>
+</svg>
