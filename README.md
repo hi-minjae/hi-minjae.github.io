@@ -24,3 +24,7 @@ Open <http://localhost:4000/>. The old `/cv.html` address forwards to the same C
 ## GitHub Pages
 
 After review, add the source to `hi-minjae/hi-minjae.github.io`. In the repository’s **Settings → Pages**, select **Deploy from a branch**, choose the publishing branch and `/(root)`, and save. GitHub Pages builds the Markdown from the source files.
+
+## University marks
+
+The education panel uses the [Kyung Hee emblem](https://en.wikipedia.org/wiki/File:Kyung_Hee_University_emblem.png), [Yonsei emblem](https://en.wikipedia.org/wiki/File:YonseiUniversityEmblem.svg), and [UW–Madison logo](https://en.wikipedia.org/wiki/File:University_of_Wisconsin-Madison_logo.svg). The marks belong to their respective universities.
