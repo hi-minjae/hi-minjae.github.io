@@ -1,4 +1,5 @@
-{% assign section_names = 'publications,education,research-experience,patents,funding,teaching,skills,military-service,interests' | split: ',' %}
+{% include sections/publications.html %}
+{% assign section_names = 'education,research-experience,patents,funding,teaching,skills,military-service,interests' | split: ',' %}
 {% for section_name in section_names %}
   {% assign section_file = 'sections/' | append: section_name | append: '.md' %}
   {% capture section_markdown %}{% include {{ section_file }} %}{% endcapture %}

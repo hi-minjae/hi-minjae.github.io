@@ -5,42 +5,75 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ site.description | escape }}">
   <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap">
-  <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'system' } catch {}
-  </script>
-  <link rel="stylesheet" href="assets/site.css">
+  <link href="assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04" rel="stylesheet"/>
+  <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" rel="stylesheet"/>
+  <link defer="" href="assets/css/academicons.min.css?f0b7046b84e425c55f3463ac249818f5" rel="stylesheet"/>
+  <link defer="" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap" rel="stylesheet" type="text/css"/>
+  <link href="assets/css/main.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/site.css?v=2">
+  <script src="assets/theme.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#content">Skip to content</a>
-  <nav class="bar" aria-label="Main">
-    <div>
-      <a href="#content">about</a>
-      <a href="#publications">publications</a>
-      <a href="#education">background</a>
-      <a href="{{ site.cv_pdf_url | escape }}">CV</a>
-      <button type="button" aria-label="Toggle dark mode"></button>
-    </div>
-  </nav>
-  <main id="content" class="page">
+<body class="fixed-top-nav">
+  <a class="sr-only sr-only-focusable" href="#content">Skip to content</a>
+<header>
+ <nav class="navbar navbar-light navbar-expand-sm fixed-top" id="navbar" role="navigation">
+  <div class="container">
+   <button aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler collapsed ml-auto" data-target="#navbarNav" data-toggle="collapse" type="button">
+    <span class="sr-only">
+     Toggle navigation
+    </span>
+    <span class="icon-bar top-bar">
+    </span>
+    <span class="icon-bar middle-bar">
+    </span>
+    <span class="icon-bar bottom-bar">
+    </span>
+   </button>
+   <div class="collapse navbar-collapse text-right" id="navbarNav">
+    <ul class="navbar-nav ml-auto flex-nowrap">
+     <li class="nav-item active">
+      <a class="nav-link" href="#content">
+       about
+      </a>
+     </li>
+     <li class="nav-item">
+      <a class="nav-link" href="#publications">
+       publications
+      </a>
+     </li>
+     <li class="nav-item">
+      <a class="nav-link" href="#education">
+       background
+      </a>
+     </li>
+     <li class="toggle-container">
+      <button aria-label="Change theme" id="light-toggle" title="Change theme">
+       <i class="ti ti-sun-moon" id="light-toggle-system">
+       </i>
+       <i class="ti ti-moon-filled" id="light-toggle-dark">
+       </i>
+       <i class="ti ti-sun-filled" id="light-toggle-light">
+       </i>
+      </button>
+     </li>
+    </ul>
+   </div>
+  </div>
+ </nav>
+ <progress id="progress" value="0">
+  <div class="progress-container">
+   <span class="progress-bar">
+   </span>
+  </div>
+ </progress>
+</header>
+
+  <main class="container mt-5" id="content">
     {{ content }}
   </main>
-  <footer><div>© {{ site.time | date: "%Y" }} {{ site.title | escape }}</div></footer>
-  <script>
-    const root = document.documentElement
-    document.querySelector('.bar button').onclick = () => {
-      root.dataset.theme = getComputedStyle(root).colorScheme === 'dark' ? 'light' : 'dark'
-      try { localStorage.setItem('theme', root.dataset.theme) } catch {}
-    }
-    const links = [...document.querySelectorAll('.bar a[href^="#"]')]
-    function updateNavigation() {
-      const current = links.filter(link => document.querySelector(link.hash).getBoundingClientRect().top <= 95).pop() || links[0]
-      links.forEach(link => link.toggleAttribute('data-active', link === current))
-      root.style.setProperty('--progress', scrollY / Math.max(1, root.scrollHeight - innerHeight))
-    }
-    addEventListener('scroll', updateNavigation, { passive: true })
-    addEventListener('resize', updateNavigation)
-    updateNavigation()
-  </script>
+  <footer class="fixed-bottom">
+    <div class="container mt-0">© Copyright {{ site.time | date: "%Y" }} {{ site.title | escape }}.</div>
+  </footer>
+  <script src="assets/navigation.js"></script>
 </body>
 </html>

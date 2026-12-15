@@ -1,6 +1,6 @@
 # Minjae Kim — Research Homepage
 
-English academic homepage for `hi-minjae/hi-minjae.github.io`. The single-page layout follows the structure of [Seunghyun An’s homepage](https://seunghyun-an.github.io/) and uses the biography, portrait, and research record from [Minjae Kim’s Notion site](https://about-minjae-kim.notion.site/).
+The layout and styles adapt [min-guk.github.io](https://github.com/min-guk/min-guk.github.io) (al-folio). See [MIT license](assets/css/LICENSE.txt). The profile and research record belong to Minjae Kim.
 
 ## Edit the site
 

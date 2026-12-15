@@ -1,27 +1,47 @@
 ---
 layout: base
 ---
-<header class="profile">
-  <h1><strong>{{ site.title | split: " " | first | escape }}</strong> {{ site.title | split: " " | last | escape }}</h1>
-  <div class="profile-copy">
-    <p class="affiliation">Ph.D. Student, Yonsei University</p>
-    <div class="bio">{{ content }}</div>
-  </div>
-  <div class="portrait">
-    <img src="assets/portrait.webp" width="1024" height="1023" alt="Minjae Kim">
-    <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>
-  </div>
-  <nav aria-label="Profile links">
-      <ul class="profile-links">
-        <li><a href="{{ site.cv_pdf_url | escape }}">CV</a></li>
-        <li aria-hidden="true" class="profile-link-separator">·</li>
-        <li><a href="{{ site.scholar_url | escape }}">Google Scholar</a></li>
-        <li aria-hidden="true" class="profile-link-separator">·</li>
-        <li><a href="{{ site.github_url | escape }}">GitHub</a></li>
-        <li aria-hidden="true" class="profile-link-separator">·</li>
-        <li><a href="{{ site.linkedin_url | escape }}">LinkedIn</a></li>
-      </ul>
-    </nav>
-</header>
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title"><span class="font-weight-bold">{{ site.title | split: " " | first | escape }}</span> {{ site.title | split: " " | last | escape }}</h1>
+    <p class="desc"></p>
+  </header>
+  <article>
+    <div class="profile float-right">
+      <figure>
+        <img src="assets/portrait.webp" class="img-fluid z-depth-1 rounded" width="1024" height="1023" alt="{{ site.title | escape }}">
+      </figure>
+      <div class="more-info"><p><a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a><br>Yonsei University</p></div>
+    </div>
+    <div class="clearfix">
+      <p>Hi, I’m {{ site.title | escape }}!</p>
+      {{ content }}
+    </div>
+<div class="social">
+ <div class="contact-icons">
+  <a aria-label="email" href="mailto:{{ site.email | escape }}" title="email">
+   <i class="fa-solid fa-envelope">
+   </i>
+  </a>
+  <a aria-label="Google Scholar" href="{{ site.scholar_url | escape }}" title="Google Scholar">
+   <i class="ai ai-google-scholar">
+   </i>
+  </a>
+  <a aria-label="GitHub" href="{{ site.github_url | escape }}" title="GitHub">
+   <i class="fa-brands fa-github">
+   </i>
+  </a>
+  <a aria-label="LinkedIn" href="{{ site.linkedin_url | escape }}" title="LinkedIn">
+   <i class="fa-brands fa-linkedin">
+   </i>
+  </a>
+  <a aria-label="CV" href="{{ site.cv_pdf_url | escape }}" title="CV">
+   <i class="ai ai-cv">
+   </i>
+  </a>
+ </div>
+</div>
 
-{% include sections.html %}
+    {% include sections.html %}
+  </article>
+</div>
