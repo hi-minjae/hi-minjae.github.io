@@ -7,7 +7,6 @@ github_url: https://github.com/hi-minjae
 linkedin_url: https://www.linkedin.com/in/minjae-kim-8a10b140b/
 cv_pdf_url: assets/Minjae-Kim-CV.pdf?v=7a93b9eb
 fscale_artifact_url: https://github.com/netlab-wisconsin/FScale
-fscale_publication_url: https://gaudi.yonsei.ac.kr/blogs/#paper-coherent-cxl-memory-fabric-nsdi-2027
 markdown: kramdown
 exclude:
   - Gemfile
