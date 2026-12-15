@@ -5,7 +5,7 @@ The layout and styles adapt [min-guk.github.io](https://github.com/min-guk/min-g
 ## Edit the site
 
 - Edit `index.md` for the introductory paragraphs.
-- Edit the files in `_includes/sections/` for publications, education, research experience, patents, funding, teaching, and other homepage content.
+- Edit the files in `_includes/sections/` for publications, projects, patents, and awards.
 - Edit `_config.yml` for contact information, profile links, and the FScale Artifact Repository URL shown with the FScale publication.
 - Replace `assets/Minjae-Kim-CV.pdf` and update the `v` value in `_config.yml` under `cv_pdf_url` when publishing a new CV.
 - Replace `assets/portrait.webp` to update the portrait. If its aspect ratio changes, update the dimensions in `_layouts/home.html`.
