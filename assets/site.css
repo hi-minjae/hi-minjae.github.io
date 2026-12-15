@@ -6,7 +6,7 @@ html { scroll-padding-top: 1rem }
 .profile .more-info { overflow-wrap: anywhere }
 .profile .more-info a { color: inherit }
 .section, article > section { margin-top: 2rem }
-article > section > h2 { text-transform: lowercase }
+.section > h2 { text-transform: lowercase }
 article > section > h3 { font-size: 1.15rem; margin: 1.5rem 0 .6rem; font-weight: 400 }
 .section ul { padding-left: 1.25rem }
 .section li { margin-bottom: .35rem }
