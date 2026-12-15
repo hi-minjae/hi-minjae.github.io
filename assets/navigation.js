@@ -19,9 +19,24 @@ function update() {
   progress.style.top = bar.offsetHeight + 'px'
   progress.max = Math.max(1, root.scrollHeight - innerHeight)
   progress.value = scrollY
-  const active = links.filter(link => document.querySelector(link.hash).getBoundingClientRect().top <= 96).pop() || links[0]
-  links.forEach(link => link.parentElement.classList.toggle('active', link === active))
 }
+const panels = [...document.querySelectorAll('[data-panel]')]
+function selectPanel() {
+  const target = document.getElementById(location.hash.slice(1))
+  const panel = target?.closest('[data-panel]') || panels[0]
+  panels.forEach(item => item.hidden = item !== panel)
+  links.forEach(link => {
+    const active = link.hash === '#' + panel.dataset.panel
+    link.parentElement.classList.toggle('active', active)
+    if (active) link.setAttribute('aria-current', 'page')
+    else link.removeAttribute('aria-current')
+  })
+  if (target && target.id !== panel.dataset.panel && panel.contains(target)) target.scrollIntoView()
+  else window.scrollTo(0, 0)
+  update()
+}
+addEventListener('hashchange', selectPanel)
+selectPanel()
 addEventListener('scroll', update, {passive:true})
 addEventListener('resize', update)
 addEventListener('load', update)

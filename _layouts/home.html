@@ -1,7 +1,7 @@
 ---
 layout: base
 ---
-<div class="post">
+<div class="post" id="about" data-panel="about">
   <header class="post-header">
     <h1 class="post-title"><span class="font-weight-bold">{{ site.title | split: " " | first | escape }}</span> {{ site.title | split: " " | last | escape }}</h1>
     <p class="desc"></p>
@@ -36,6 +36,20 @@ layout: base
       <p>Hi, I’m {{ site.title | escape }}!</p>
       {{ content }}
     </div>
-    {% include sections.html %}
+    <section aria-labelledby="selected-publications">
+      <h2 id="selected-publications">Selected Publications</h2>
+      <div class="publications">
+        <ol class="bibliography">
+          {% include papers/nsdi.html prefix="selected-" %}
+          {% include papers/tetc.html prefix="selected-" %}
+          {% include papers/cal.html prefix="selected-" %}
+          {% include papers/micro.html prefix="selected-" %}
+          {% include papers/tc.html prefix="selected-" %}
+        </ol>
+      </div>
+    </section>
   </article>
 </div>
+<article>
+  {% include sections.html %}
+</article>

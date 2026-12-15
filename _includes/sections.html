@@ -1,4 +1,5 @@
 {% include sections/publications.html %}
+<div id="background" data-panel="background">
 {% assign section_names = 'education,research-experience,patents,funding,teaching,skills,military-service,interests' | split: ',' %}
 {% for section_name in section_names %}
   {% assign section_file = 'sections/' | append: section_name | append: '.md' %}
@@ -7,3 +8,4 @@
     {{ section_markdown | markdownify }}
   </section>
 {% endfor %}
+</div>
