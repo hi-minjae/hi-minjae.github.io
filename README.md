@@ -27,4 +27,4 @@ After review, add the source to `hi-minjae/hi-minjae.github.io`. In the reposito
 
 ## University marks
 
-The education panel uses the [Kyung Hee emblem](https://en.wikipedia.org/wiki/File:Kyung_Hee_University_emblem.png), [Yonsei emblem](https://en.wikipedia.org/wiki/File:YonseiUniversityEmblem.svg), and [UW–Madison logo](https://en.wikipedia.org/wiki/File:University_of_Wisconsin-Madison_logo.svg). The marks belong to their respective universities.
+The education panel uses the [Kyung Hee emblem](https://en.wikipedia.org/wiki/File:Kyung_Hee_University_emblem.png), [Yonsei logo](https://www.yonsei.ac.kr/sites/en_sc/images/common/header_logo2.png), and [UW–Madison logo](https://en.wikipedia.org/wiki/File:University_of_Wisconsin-Madison_logo.svg). The marks belong to their respective universities.
