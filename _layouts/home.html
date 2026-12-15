@@ -11,37 +11,30 @@ layout: base
       <figure class="z-depth-1">
         <img src="assets/portrait.webp" class="img-fluid" width="1024" height="1023" alt="{{ site.title | escape }}">
       </figure>
-      <div class="more-info"><p><a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a><br>Yonsei University</p></div>
+      <div class="social">
+       <div class="contact-icons">
+        <a aria-label="email" href="mailto:{{ site.email | escape }}" title="email">
+         <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a aria-label="Google Scholar" href="{{ site.scholar_url | escape }}" title="Google Scholar">
+         <i class="ai ai-google-scholar"></i>
+        </a>
+        <a aria-label="GitHub" href="{{ site.github_url | escape }}" title="GitHub">
+         <i class="fa-brands fa-github"></i>
+        </a>
+        <a aria-label="LinkedIn" href="{{ site.linkedin_url | escape }}" title="LinkedIn">
+         <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a aria-label="CV" href="{{ site.cv_pdf_url | escape }}" title="CV">
+         <i class="ai ai-cv"></i>
+        </a>
+       </div>
+      </div>
     </div>
     <div class="clearfix">
       <p>Hi, I’m {{ site.title | escape }}!</p>
       {{ content }}
     </div>
-<div class="social">
- <div class="contact-icons">
-  <a aria-label="email" href="mailto:{{ site.email | escape }}" title="email">
-   <i class="fa-solid fa-envelope">
-   </i>
-  </a>
-  <a aria-label="Google Scholar" href="{{ site.scholar_url | escape }}" title="Google Scholar">
-   <i class="ai ai-google-scholar">
-   </i>
-  </a>
-  <a aria-label="GitHub" href="{{ site.github_url | escape }}" title="GitHub">
-   <i class="fa-brands fa-github">
-   </i>
-  </a>
-  <a aria-label="LinkedIn" href="{{ site.linkedin_url | escape }}" title="LinkedIn">
-   <i class="fa-brands fa-linkedin">
-   </i>
-  </a>
-  <a aria-label="CV" href="{{ site.cv_pdf_url | escape }}" title="CV">
-   <i class="ai ai-cv">
-   </i>
-  </a>
- </div>
-</div>
-
     {% include sections.html %}
   </article>
 </div>
