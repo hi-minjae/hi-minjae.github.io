@@ -1,4 +1,4 @@
-## Research Experience {#research-experience}
+## Research Projects {#research-experience}
 
 ### Development of a CXL-Based PNM Architecture and Simulation Platform for LLM Acceleration
 
