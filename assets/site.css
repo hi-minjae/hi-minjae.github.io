@@ -1,7 +1,8 @@
 html { scroll-padding-top: 1rem }
-.profile { width: min(34%, 16rem) }
+.profile { width: clamp(12.5rem, 34%, 16rem) }
 .profile .social { padding: 0 }
-.profile .contact-icons { display: flex; align-items: center; justify-content: space-between }
+.profile .last-update { font-size: .8rem; line-height: 1.5; text-align: right }
+.profile .contact-icons { display: flex; align-items: center; justify-content: flex-end; gap: .6rem }
 .profile .contact-icons a { display: flex; align-items: center; min-height: 2.5rem; line-height: 1 }
 .profile figure { aspect-ratio: 1; overflow: hidden; margin-bottom: .65rem }
 /* Crop the transparent circular edges of the original portrait. */
