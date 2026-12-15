@@ -19,20 +19,7 @@ article > section > h3 { font-size: 1.15rem; margin: 1.5rem 0 .6rem; font-weight
   .profile { float: none !important; width: min(100%, 20rem); margin: 0 auto 1rem !important }
   .publications .abbr { max-width: 8rem }
 }
-#award h3 { font-size: 1.25rem; margin-top: 2rem; font-weight: 400 }
-.award-list {
-  display: grid;
-  grid-template-columns: 8rem 1fr;
-  gap: 1.1rem 1rem;
-  margin-top: 1.25rem;
-}
-.award-list dt { color: var(--global-theme-color); font-weight: 500 }
-.award-list dd { margin: 0; font-weight: 400 }
-.award-list dd span { display: block; font-size: .94rem; font-weight: 300 }
-.award-list.semesters { row-gap: .35rem; margin-top: 0 }
-@media (max-width: 575px) {
-  .award-list { grid-template-columns: 1fr; row-gap: .2rem }
-  .award-list dd { margin-bottom: .8rem }
-  .award-list.semesters { grid-template-columns: 4rem 1fr }
-  .semesters dd { margin: 0 }
-}
+.section[data-panel] > h3,
+.section[data-panel] > p { margin-left: 1.2rem }
+.section[data-panel] > h3 { display: list-item; list-style: disc outside }
+.section[data-panel] > h3::marker { font-size: .8em }
