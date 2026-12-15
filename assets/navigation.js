@@ -1,5 +1,5 @@
 document.querySelector('#light-toggle').onclick = () => {
-  const next = {system:'light', light:'dark', dark:'system'}[root.dataset.themeSetting]
+  const next = {light:'dark', dark:'light'}[root.dataset.themeSetting]
   setTheme(next)
   try { localStorage.setItem('theme', next) } catch {}
 }

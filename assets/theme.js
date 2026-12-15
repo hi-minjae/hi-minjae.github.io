@@ -1,12 +1,8 @@
 const root = document.documentElement
-const preference = matchMedia('(prefers-color-scheme: dark)')
 function setTheme(mode) {
   root.dataset.themeSetting = mode
-  root.dataset.theme = mode === 'system' ? (preference.matches ? 'dark' : 'light') : mode
+  root.dataset.theme = mode
 }
-let mode = 'system'
-try { mode = localStorage.getItem('theme') || mode } catch {}
+let mode = 'light'
+try { if (localStorage.getItem('theme') === 'dark') mode = 'dark' } catch {}
 setTheme(mode)
-preference.addEventListener('change', () => {
-  if (root.dataset.themeSetting === 'system') setTheme('system')
-})
