@@ -1,5 +1,6 @@
 :root {
   color-scheme: light;
+  --line: color-mix(in srgb, currentColor 13%, transparent);
   --paper: white;
   --ink: #202124;
   --accent: #00369f;
@@ -22,48 +23,96 @@
 body { margin:0; background:var(--paper); color:var(--ink) }
 a { color:var(--accent); text-decoration:none }
 a:hover { text-decoration:underline }
-.page, .bar div, footer div { max-width:48rem; margin:auto; padding-inline:1rem }
-.bar, footer { position:fixed; inset:0 0 auto; z-index:2; background:var(--paper) }
-.bar { box-shadow:0 2px 6px #0002 }
+.page, .bar div, footer div { max-width:51rem; margin:auto; padding-inline:1rem }
+.bar { position:fixed; inset:0 0 auto; z-index:2; background:var(--paper) }
+.bar { border-bottom:1px solid var(--line) }
 .bar div { display:flex; align-items:center; justify-content:flex-end; height:3.5rem; gap:clamp(.5rem,2vw,1.25rem) }
 .bar a { color:inherit }
 .bar [data-active] { color:var(--accent); font-weight:500 }
 .bar::after { content:''; display:block; height:2px; background:var(--accent); transform-origin:left; transform:scaleX(var(--progress,0)) }
 button { cursor:pointer; background:none; border:none; color:inherit; font-size:1.4rem; padding:.25rem }
 button::before { content:'◐' }
-footer { inset:auto 0 0; background:#202124; color:#eee; padding:.5rem 0; font-size:.8rem }
+footer { border-top:1px solid var(--line); color:var(--muted); padding:1.4rem 0; font-size:.8rem }
 .skip-link { position:fixed; top:-4rem; z-index:3; background:var(--paper); padding:1rem }
 .skip-link:focus { top:0 }
-.page { padding-block:6.5rem 5rem }
-.profile { display:grid; grid-template-columns:minmax(0,1fr) 30%; column-gap:1.5rem }
-h1, .profile nav { grid-column:1/-1 }
-h1, h2 { font-weight:300; line-height:1.2; margin:0 0 .8rem }
-h1 { font-size:2.5rem }
+.page { padding-block:6.75rem 4rem }
+.profile {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 28%;
+  column-gap:clamp(2rem,5vw,3.5rem);
+  align-items:start;
+}
+.profile > * { grid-column:1 }
+h1, h2 { margin:0; font-weight:300; line-height:1.2; letter-spacing:-.025em }
+h1 { font-size:2.6rem }
 h1 strong { font-weight:700 }
-.affiliation { margin:0; color:var(--muted) }
-.portrait { font: .82rem/1.5 monospace; overflow-wrap:anywhere }
-.portrait img { display:block; width:100%; height:auto; border-radius:4px; box-shadow:0 2px 6px #0003; margin-bottom:.6rem }
-.profile-links { display:flex; justify-content:center; flex-wrap:wrap; gap:.6rem; padding:0; list-style:none; font-weight:500 }
-.section { margin-top:1.8rem }
-h2 { font-size:2rem; text-transform:lowercase }
-h3 { font-weight:400; font-size:1.12rem; margin:1.25rem 0 .5rem }
-h4 { font-size:1rem; font-weight:500; margin:1rem 0 .2rem; position:relative }
-.section p { margin:0 0 1.5rem }
-.section ul { padding-left:1.3rem; margin-top:.4rem }
-.section:first-of-type h3 { font-size:.95rem; color:var(--muted) }
-h4, h4 + p { margin-left:8rem }
-.venue { position:absolute; left:-8rem; top:.1rem; width:6.25rem; text-align:center; font-size:.8rem; line-height:1.7; border-radius:4px; background:var(--accent); color:var(--paper) }
-h4 + p strong { font-weight:400; text-decoration:underline }
-h4 + p a { display:inline-block; padding:.08rem .45rem; border:1px solid; border-radius:4px; font-size:.8rem; font-weight:400 }
-@media (max-width:38rem) {
-  .bar div { justify-content:center; font-size:clamp(.76rem,3.7vw,.94rem); padding:0 .3rem }
-  .page { padding-top:5rem }
-  .profile { display:flex; flex-direction:column }
-  h1 { order:-2 }
-  .portrait { order:-1; width:min(14rem,100%); margin:0 auto 1rem; text-align:center }
-  .profile-links { font-size:.9rem; gap:.35rem }
-  h4, h4 + p { margin-left:0 }
-  .venue { position:static; display:block; width:5rem; margin-bottom:.4rem }
+.affiliation { margin:.35rem 0 1.2rem; color:var(--muted); font-weight:400 }
+.bio { line-height:1.62; text-wrap:pretty }
+.bio p { margin:0 0 .85rem }
+.profile .portrait {
+  grid-column:2;
+  grid-row:1 / 4;
+  align-self:center;
+  text-align:center;
+  font-size:.88rem;
+  font-weight:400;
+  overflow-wrap:anywhere;
+}
+.portrait img { display:block; width:100%; height:auto; border-radius:50%; margin:0 auto .9rem }
+.profile-links { display:flex; flex-wrap:wrap; gap:.7rem; padding:0; margin:.35rem 0 0; list-style:none; font-weight:500; font-size:.95rem }
+.profile-link-separator { color:var(--muted) }
+.section { margin-top:2.6rem; border-top:1px solid var(--line); padding-top:1.7rem }
+h2 { font-size:2rem; text-transform:lowercase; margin-bottom:1.35rem }
+h3, h4 { font-weight:500; font-size:1.04rem; line-height:1.4; margin:1.35rem 0 .3rem; text-wrap:pretty }
+.section p { margin-block:0 1.4rem; text-wrap:pretty }
+.section ul { padding-left:1.15rem; margin-block:.4rem 0 }
+.section li { padding-left:.2rem; margin-bottom:.35rem }
+.section li::marker { color:var(--accent); font-size:.8em }
+.section strong { font-weight:500 }
+.section:first-of-type { --indent:6.8rem }
+.section:first-of-type h3 { font-size:.84rem; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); margin:2rem 0 1.15rem }
+.section:first-of-type h2 + h3 { margin-top:0 }
+h4, h4 + p { margin-inline-start:var(--indent) }
+h4 { position:relative; margin-top:0 }
+.venue {
+  position:absolute;
+  left:calc(-1 * var(--indent));
+  top:.05rem;
+  width:5.3rem;
+  text-align:center;
+  font-size:.78rem;
+  letter-spacing:.04em;
+  line-height:1.85;
+  border-radius:4px;
+  background:var(--accent);
+  color:var(--paper);
+}
+.section h4 + p { font-size:.94rem; line-height:1.55; margin-bottom:1.7rem }
+h4 + p strong { white-space:nowrap }
+h4 + p em { color:var(--muted); display:inline; font-weight:400 }
+h4 + p a {
+  display:inline-block;
+  padding:.15rem .55rem;
+  margin:.45rem .25rem 0 0;
+  border:1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius:4px;
+  font-size:.8rem;
+  font-weight:400;
+}
+h4 + p a:hover { background:var(--accent); color:var(--paper); text-decoration:none }
+@media (max-width:43rem) {
+  .bar div { justify-content:center; font-size:clamp(.78rem,3.7vw,.94rem); padding:0 .3rem }
+  .page { padding:5.25rem 5vw 2rem }
+  .profile { display:flex; flex-direction:column; align-items:center }
+  .profile .portrait { order:-1; margin-bottom:1rem }
+  .portrait img { width:9rem; margin-bottom:.5rem }
+  h1 { font-size:2.15rem }
+  .affiliation { text-align:center }
+  .profile-links { font-size:.9rem; gap:clamp(.27rem,1.6vw,.6rem); justify-content:center }
+  .section { margin-top:2rem; padding-top:1.3rem }
+  .section:first-of-type { --indent:0rem }
+  .venue { position:static; display:block; width:4.5rem; margin-bottom:.5rem }
+  h2 { font-size:1.8rem }
 }
 @media print {
   .bar, footer, .skip-link { display:none }
