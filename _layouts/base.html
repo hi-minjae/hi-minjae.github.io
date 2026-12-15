@@ -5,12 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ site.description | escape }}">
   <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'system' } catch {}
+  </script>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
+  <nav class="bar" aria-label="Main">
+    <div>
+      <a href="#content">about</a>
+      <a href="#publications">publications</a>
+      <a href="#education">background</a>
+      <a href="{{ site.cv_pdf_url | escape }}">CV</a>
+      <button type="button" aria-label="Toggle dark mode"></button>
+    </div>
+  </nav>
   <main id="content" class="page">
     {{ content }}
   </main>
+  <footer><div>© {{ site.time | date: "%Y" }} {{ site.title | escape }}</div></footer>
+  <script>
+    const root = document.documentElement
+    document.querySelector('.bar button').onclick = () => {
+      root.dataset.theme = getComputedStyle(root).colorScheme === 'dark' ? 'light' : 'dark'
+      try { localStorage.setItem('theme', root.dataset.theme) } catch {}
+    }
+    const links = [...document.querySelectorAll('.bar a[href^="#"]')]
+    function updateNavigation() {
+      const current = links.filter(link => document.querySelector(link.hash).getBoundingClientRect().top <= 95).pop() || links[0]
+      links.forEach(link => link.toggleAttribute('data-active', link === current))
+      root.style.setProperty('--progress', scrollY / Math.max(1, root.scrollHeight - innerHeight))
+    }
+    addEventListener('scroll', updateNavigation, { passive: true })
+    addEventListener('resize', updateNavigation)
+    updateNavigation()
+  </script>
 </body>
 </html>

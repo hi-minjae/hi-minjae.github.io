@@ -2,10 +2,16 @@
 layout: base
 ---
 <header class="profile">
+  <h1><strong>{{ site.title | split: " " | first | escape }}</strong> {{ site.title | split: " " | last | escape }}</h1>
   <div class="profile-copy">
-    <h1>{{ site.title | escape }}</h1>
     <p class="affiliation">Ph.D. Student, Yonsei University</p>
-    <nav aria-label="Profile links">
+    <div class="bio">{{ content }}</div>
+  </div>
+  <div class="portrait">
+    <img src="assets/portrait.webp" width="1024" height="1023" alt="Minjae Kim">
+    <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>
+  </div>
+  <nav aria-label="Profile links">
       <ul class="profile-links">
         <li><a href="{{ site.cv_pdf_url | escape }}">CV</a></li>
         <li aria-hidden="true" class="profile-link-separator">·</li>
@@ -16,12 +22,6 @@ layout: base
         <li><a href="{{ site.linkedin_url | escape }}">LinkedIn</a></li>
       </ul>
     </nav>
-    <div class="bio">{{ content }}</div>
-  </div>
-  <div class="portrait">
-    <img src="assets/portrait.webp" width="1024" height="1023" alt="Minjae Kim">
-    <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>
-  </div>
 </header>
 
 {% include sections.html %}
