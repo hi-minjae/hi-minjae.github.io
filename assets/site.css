@@ -23,3 +23,6 @@ article > section > h3 { font-size: 1.15rem; margin: 1.5rem 0 .6rem; font-weight
 .section[data-panel] > p { margin-left: 1.2rem }
 .section[data-panel] > h3 { display: list-item; list-style: disc outside }
 .section[data-panel] > h3::marker { font-size: .8em }
+#email-panel { text-align: right; font-size: .88rem; margin-bottom: .4rem; overflow-wrap: anywhere }
+#email-panel a { user-select: all }
+#copy-email { color: var(--global-theme-color); background: transparent; border: 1px solid currentColor; border-radius: 4px; padding: .15rem .35rem; cursor: pointer; font-size: .8rem }

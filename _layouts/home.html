@@ -13,7 +13,7 @@ layout: base
       </figure>
       <div class="social">
        <div class="contact-icons">
-        <a aria-label="email" href="mailto:{{ site.email | escape }}" title="email">
+        <a aria-label="email" href="mailto:{{ site.email | escape }}" title="{{ site.email | escape }}" id="email-toggle" aria-expanded="false" aria-controls="email-panel">
          <i class="fa-solid fa-envelope"></i>
         </a>
         <a aria-label="Google Scholar" href="{{ site.scholar_url | escape }}" title="Google Scholar">
@@ -28,6 +28,10 @@ layout: base
         <a aria-label="CV" href="{{ site.cv_pdf_url | escape }}" title="CV">
          <i class="ai ai-cv"></i>
         </a>
+       </div>
+       <div id="email-panel" hidden>
+         <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>
+         <button type="button" id="copy-email" aria-live="polite">Copy</button>
        </div>
        <div class="last-update">Last update (<time datetime="2026-12-15">December 15, 2026</time>)</div>
       </div>

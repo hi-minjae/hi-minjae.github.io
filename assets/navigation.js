@@ -42,3 +42,28 @@ addEventListener('resize', update)
 addEventListener('load', update)
 new ResizeObserver(update).observe(bar)
 update()
+
+const emailToggle = document.getElementById('email-toggle')
+const emailPanel = document.getElementById('email-panel')
+const copyEmail = document.getElementById('copy-email')
+emailToggle.addEventListener('click', event => {
+  event.preventDefault()
+  emailPanel.hidden = !emailPanel.hidden
+  emailToggle.setAttribute('aria-expanded', String(!emailPanel.hidden))
+  copyEmail.textContent = 'Copy'
+  update()
+})
+copyEmail.onclick = async () => {
+  const address = emailPanel.querySelector('a')
+  try {
+    await navigator.clipboard.writeText(address.textContent)
+    copyEmail.textContent = 'Copied!'
+  } catch {
+    const range = document.createRange()
+    range.selectNodeContents(address)
+    const selection = window.getSelection()
+    selection.removeAllRanges()
+    selection.addRange(range)
+    copyEmail.textContent = 'Selected'
+  }
+}
