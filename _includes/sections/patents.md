@@ -20,9 +20,9 @@ Samsung Electronics and Yonsei University · Chinese patent application 20241166
 ### Apparatus and Method for Scheduling Heterogeneous Multi-Core Processors Based on Reinforcement Learning
 
 Jaewon Kwon, Yongju Lee, Hongju Kal, **Minjae Kim**, Youngsok Kim, and Won Woo Ro  
-Korean patent application 10-2023-0133198 · Yonsei University · 2023
+Yonsei University Industry-Academic Cooperation Foundation · [Korean Patent 10-2895386](https://patents.google.com/patent/KR102895386B1/en) · Registered December 1, 2025
 
 ### Heterogeneous Multi-Core Process and System Using Near Data Processing
 
 Jaewon Kwon, Yongju Lee, Hongju Kal, **Minjae Kim**, and Won Woo Ro  
-Korean patent application 10-2022-0156141 · Yonsei University · 2022
+Yonsei University Industry-Academic Cooperation Foundation · [Korean Patent 10-2864772](https://patents.google.com/patent/KR102864772B1/en) · Registered September 22, 2025
