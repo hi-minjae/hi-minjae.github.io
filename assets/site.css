@@ -1,7 +1,8 @@
 html { scroll-padding-top: 1rem }
 .profile { width: clamp(12.5rem, 34%, 16rem) }
 .profile .social { padding: 0 }
-.profile .last-update { font-size: .8rem; line-height: 1.5; text-align: right }
+.profile .last-update { color: var(--global-bg-color, #fff); font-size: .8rem; line-height: 1.5; text-align: right }
+.profile .last-update::selection, .profile .last-update time::selection { color: #fff; background-color: #174ea6 }
 .profile .contact-icons { display: flex; align-items: center; justify-content: flex-end; gap: .6rem }
 .profile .contact-icons a { display: flex; align-items: center; min-height: 2.5rem; line-height: 1 }
 .profile figure { aspect-ratio: 1; overflow: hidden; margin-bottom: .65rem }
